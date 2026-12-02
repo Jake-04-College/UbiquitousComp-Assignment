@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "783332136038",
+    "project_id": "ubi-project-7fe6f",
+    "storage_bucket": "ubi-project-7fe6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783332136038:android:c181a7d0c8ab259e2949a7",
+        "android_client_info": {
+          "package_name": "com.example.libertieseventsandservicesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5SU2w3FkL_qBNN0y7QcSqu-WrQ2X6lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

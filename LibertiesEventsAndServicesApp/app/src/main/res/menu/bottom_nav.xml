@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_events"
+        android:icon="@drawable/event"
+        android:title="Events" />
+    <item
+        android:id="@+id/nav_services"
+        android:icon="@drawable/linked_services"
+        android:title="Services" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/person"
+        android:title="Profile" />
+</menu>
